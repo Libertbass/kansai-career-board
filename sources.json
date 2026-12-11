@@ -148,17 +148,17 @@
       "name": "学校法人甲南学園（甲南大学）",
       "commute": "約35〜45分（摂津本山）",
       "salary_band": "480〜620万円＋",
-      "url": "https://www.konan-u.ac.jp/saiyou/",
+      "url": "https://www.konan-u.ac.jp/saiyou/information/",
       "canary": "甲南"
     },
     {
       "id": "osaka_u",
       "category": "大学職員",
-      "name": "国立大学法人大阪大学",
+      "name": "国立大学法人大阪大学（事務系職員）",
       "commute": "約38〜58分（豊中・吹田）",
       "salary_band": "430〜560万円＋",
-      "url": "https://www.osaka-u.ac.jp/ja/news/employ",
-      "canary": "採用"
+      "url": "https://www.osaka-u.ac.jp/ja/guide/employment/admin_staff",
+      "canary": "職員採用"
     },
     {
       "id": "kobe_u",
@@ -271,10 +271,10 @@
     {
       "id": "courts_osaka",
       "category": "自治体・官公庁",
-      "name": "裁判所（大阪高裁・地裁 選考採用情報）",
-      "commute": "約18〜22分（淀屋橋・北浜）",
+      "name": "裁判所（選考採用・社会人採用情報）",
+      "commute": "約18〜22分（大阪高裁・地裁：淀屋橋）",
       "salary_band": "440〜530万円",
-      "url": "https://www.courts.go.jp/osaka/about_tiho/saiyo/index.html",
+      "url": "https://www.courts.go.jp/saiyo/index.html",
       "canary": "採用"
     },
     {
@@ -292,7 +292,7 @@
       "name": "外国人技能実習機構（育成就労・大阪事務所）",
       "commute": "約15〜20分（転居転勤なし）",
       "salary_band": "420〜530万円",
-      "url": "https://www.otit.go.jp/saiyou/",
+      "url": "https://www.otit.go.jp/saiyou/post.html",
       "canary": "外国人技能実習機構"
     },
     {
@@ -316,10 +316,10 @@
     {
       "id": "osaka_cci",
       "category": "準公的・国際",
-      "name": "大阪商工会議所（職員採用）",
+      "name": "大阪商工会議所（職員募集要項）",
       "commute": "約15〜18分（堺筋本町）",
       "salary_band": "450〜600万円＋",
-      "url": "https://www.osaka.cci.or.jp/Saiyou/",
+      "url": "https://www.osaka.cci.or.jp/Saiyou/information/",
       "canary": "大阪商工会議所"
     }
   ],
@@ -353,6 +353,18 @@
       "desc": "フリーワードに「学校法人」や「公益財団法人」＋大阪府・正社員を入れて隠れ優良公募を検索",
       "badge": "穴場ルート",
       "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=initDisp&screenId=GECA110010"
+    },
+    {
+      "name": "マイナビ転職（関西の学校法人・官公庁・団体 検索）",
+      "desc": "応募から2〜3か月で入社できる私立大学の期中欠員募集・公的団体の正職員求人をチェック",
+      "badge": "2〜3か月入社枠",
+      "url": "https://tenshoku.mynavi.jp/list/o16114+o16115/p27+p28/"
+    },
+    {
+      "name": "doda（大阪・兵庫の学校法人／コンプライアンス内勤）",
+      "desc": "公立大学法人や大手企業の法務・反社チェック・コンプライアンス正社員（即入社枠）検索用",
+      "badge": "2〜3か月入社枠",
+      "url": "https://doda.jp/DodaFront/View/JobSearchList.action?pr=27%2C28&kw=%E5%AD%A6%E6%A0%A1%E6%B3%95%E4%BA%BA"
     },
     {
       "name": "厚労省「しょくばらぼ」（応募前の企業裏取り）",

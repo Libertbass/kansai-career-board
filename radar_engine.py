@@ -46,8 +46,12 @@ RECRUIT_ANCHORS = (
 POSITIVE_KEYWORDS = (
     "事務",
     "総合職",
+    "一般職",
+    "専門職",
+    "コーディネーター",
     "社会人",
     "経験者",
+    "既卒",
     "キャリア採用",
     "中途",
     "専任",
@@ -223,8 +227,26 @@ def probe_pdf_head(url: str, ctx: ssl.SSLContext, timeout: int = 5) -> str:
         return ""
 
 
-def compute_source_fingerprint(links: list[dict[str, Any]]) -> str:
+def extract_inline_schedule_digest(html_text: str) -> str:
+    """Captures inline recruitment schedule/requirement sentences for pages without separate PDF links."""
+    stripped = re.sub(r"<(script|style|footer|nav)[^>]*>.*?</\1>", " ", html_text, flags=re.I | re.S)
+    text = html.unescape(re.sub(r"<[^>]+>", "\n", stripped))
+    keep: list[str] = []
+    for raw_line in text.splitlines():
+        line = re.sub(r"\s+", " ", raw_line).strip()
+        if len(line) < 6 or len(line) > 180:
+            continue
+        if any(n in line for n in ("更新日", "アクセス", "Copyright", "ページ番号", "閲覧補助")):
+            continue
+        if any(k in line for k in ("受付期間", "応募期間", "申込期間", "募集期間", "締切", "募集要項", "試験案内", "採用予定")):
+            keep.append(line)
+    return hashlib.sha256("\n".join(keep[:30]).encode("utf-8")).hexdigest()[:16]
+
+
+def compute_source_fingerprint(links: list[dict[str, Any]], inline_digest: str = "") -> str:
     canonical = sorted(f"{l['url']}::{l['label']}::{l.get('pdf_sig', '')}" for l in links)
+    if inline_digest:
+        canonical.append(f"__INLINE__::{inline_digest}")
     return hashlib.sha256("\n".join(canonical).encode("utf-8")).hexdigest()[:20]
 
 
@@ -264,10 +286,12 @@ def fetch_one_source(src: dict[str, Any], prev_state: dict[str, Any], timeout: i
                 lk["pdf_sig"] = probe_pdf_head(lk["url"], ctx)
                 pdf_checked += 1
 
-        fp = compute_source_fingerprint(links)
+        inline_dig = extract_inline_schedule_digest(txt)
+        fp = compute_source_fingerprint(links, inline_dig)
         prev_entry = prev_state.get("sources", {}).get(sid)
         prev_urls = set(prev_entry.get("seen_urls", [])) if prev_entry else set()
         prev_pdfs = prev_entry.get("pdf_sigs", {}) if prev_entry else {}
+        prev_inline = prev_entry.get("inline_digest", "") if prev_entry else ""
 
         new_links = []
         for lk in links:
@@ -281,7 +305,10 @@ def fetch_one_source(src: dict[str, Any], prev_state: dict[str, Any], timeout: i
             if is_new:
                 new_links.append(lk)
 
-        has_changes = bool(prev_entry is not None and (prev_entry.get("fingerprint") != fp) and len(new_links) > 0)
+        inline_changed = bool(prev_entry is not None and prev_inline and prev_inline != inline_dig)
+        has_changes = bool(
+            prev_entry is not None and (prev_entry.get("fingerprint") != fp) and (len(new_links) > 0 or inline_changed)
+        )
         out.update(
             {
                 "ok": True,
@@ -291,6 +318,7 @@ def fetch_one_source(src: dict[str, Any], prev_state: dict[str, Any], timeout: i
                 "new_links": new_links,
                 "has_changes": has_changes,
                 "fingerprint": fp,
+                "inline_digest": inline_dig,
                 "pdf_sigs": {lk["url"]: lk["pdf_sig"] for lk in links if lk["is_pdf"] and lk["pdf_sig"]},
                 "seen_urls": [lk["url"] for lk in links],
             }
@@ -435,6 +463,7 @@ def main() -> int:
             "sources": {
                 r["id"]: {
                     "fingerprint": r.get("fingerprint", ""),
+                    "inline_digest": r.get("inline_digest", ""),
                     "seen_urls": r.get("seen_urls", []),
                     "pdf_sigs": r.get("pdf_sigs", {}),
                 }

@@ -11,7 +11,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cryptography.exceptions import InvalidTag
 from crypto_aes import decrypt_payload_envelope, encrypt_payload_for_webcrypto
 from dashboard_pwa import render_board_pwa_html
-from radar_engine import classify_link, compute_source_fingerprint, extract_relevant_links
+from radar_engine import (
+    classify_link,
+    compute_source_fingerprint,
+    extract_inline_schedule_digest,
+    extract_relevant_links,
+)
 
 
 class TestRadarEngine(unittest.TestCase):
@@ -79,6 +84,17 @@ class TestRadarEngine(unittest.TestCase):
         html_doc = render_board_pwa_html(encrypted_envelope=env)
         self.assertNotIn(secret_org, html_doc)
         self.assertIn('const MODE = "encrypted";', html_doc)
+
+
+    def test_inline_schedule_digest_detects_text_only_recruitment_updates(self) -> None:
+        h1 = "<html><body><main><p>受付期間：2026年9月1日〜9月30日（受付終了）</p><footer>更新日: 2026-12-01</footer></main></body></html>"
+        h2 = "<html><body><main><p>受付期間：2026年9月1日〜9月30日（受付終了）</p><footer>更新日: 2026-12-11</footer></main></body></html>"
+        h3 = "<html><body><main><p>受付期間：2027年1月10日〜1月31日（募集中）</p><footer>更新日: 2026-12-11</footer></main></body></html>"
+        d1 = extract_inline_schedule_digest(h1)
+        d2 = extract_inline_schedule_digest(h2)
+        d3 = extract_inline_schedule_digest(h3)
+        self.assertEqual(d1, d2)
+        self.assertNotEqual(d1, d3)
 
 
 if __name__ == "__main__":

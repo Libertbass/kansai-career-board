@@ -1,16 +1,19 @@
 {
-  "updated_at_jst": "2026-12-11 19:16 JST",
+  "updated_at_jst": "2026-12-11 19:26 JST",
   "sources": {
     "ompu": {
-      "fingerprint": "4df0daf936521573ff37",
+      "fingerprint": "7eef9d47cbd5fa0dd01b",
+      "inline_digest": "47841b3d98da7cd5",
       "seen_urls": [
         "https://www.omu.moe/news/2026-11-30-55e5379d.html",
+        "https://www.omu.moe/news/2026-12-03-2a0f5db2.html",
         "https://www.omu.moe/news/2026-10-09-c2205a28.html"
       ],
       "pdf_sigs": {}
     },
     "kansai_u": {
-      "fingerprint": "b258dffa3a1cdb5ed9ed",
+      "fingerprint": "5e359dc99d11b908c319",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.kansai-u.ac.jp/saiyo/annai/keiken/",
         "https://www.kansai-u.ac.jp/saiyo/annai/cf111edab6d88de1d499bd51fc84cdff483a6bb6.html",
@@ -36,7 +39,8 @@
       "pdf_sigs": {}
     },
     "josho": {
-      "fingerprint": "7e60fa7e63ac76112a81",
+      "fingerprint": "db685f72ff5216d569e7",
+      "inline_digest": "3c4168f8ffd3b809",
       "seen_urls": [
         "https://www.josho.ac.jp/recruit/recruit/entry.html",
         "https://www.josho.ac.jp/recruit/index.html",
@@ -47,7 +51,8 @@
       "pdf_sigs": {}
     },
     "kindai": {
-      "fingerprint": "e97c5beb467b05414e20",
+      "fingerprint": "9a1c7ea57870a5b99a2e",
+      "inline_digest": "ed9acb31c2254a2f",
       "seen_urls": [
         "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20250930-01.pdf",
         "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20250616-01.pdf",
@@ -68,7 +73,8 @@
       }
     },
     "kwansei": {
-      "fingerprint": "7766dd328216ae5ed2d3",
+      "fingerprint": "29863a40ab4bfeb2432e",
+      "inline_digest": "c5456dd7c361a4b4",
       "seen_urls": [
         "https://ef.kwansei.ac.jp/assets/7401b52d9972e1e9d4549a64cdb39942.pdf",
         "https://ef.kwansei.ac.jp/assets/b70fa1cc3d462e4c7089c44c2b2c3072.pdf",
@@ -87,21 +93,33 @@
       }
     },
     "konan": {
-      "fingerprint": "9d398c10f6e14d7823e8",
+      "fingerprint": "df696b961665be485a96",
+      "inline_digest": "f4b943de6a35bbad",
       "seen_urls": [
-        "https://www.konan-u.ac.jp/saiyou/information/"
+        "https://www.konan-u.ac.jp/saiyou/information/youkou-2027ver2.pdf",
+        "https://www.konan-u.ac.jp/saiyou/information/youkou-2026-kisotsu.pdf",
+        "https://www.konan-u.ac.jp/saiyou/"
       ],
-      "pdf_sigs": {}
+      "pdf_sigs": {
+        "https://www.konan-u.ac.jp/saiyou/information/youkou-2027ver2.pdf": "\"2d61d-65aeeb3621faa\"|Tue, 08 Sep 2026 01:31:58 GMT|185885",
+        "https://www.konan-u.ac.jp/saiyou/information/youkou-2026-kisotsu.pdf": "||"
+      }
     },
     "osaka_u": {
-      "fingerprint": "4c0c4848477bc5257358",
+      "fingerprint": "194c225f3919570684bc",
+      "inline_digest": "7687e2d5a3ceea76",
       "seen_urls": [
+        "https://www.osaka-u.ac.jp/ja/guide/employment/files/20261208_igaku_gijutsu-senmon.pdf/@@download/file",
+        "https://www.osaka-u.ac.jp/ja/guide/employment/files/2t1sz/@@download/file",
         "https://www.osaka-u.ac.jp/ja/guide/employment"
       ],
-      "pdf_sigs": {}
+      "pdf_sigs": {
+        "https://www.osaka-u.ac.jp/ja/guide/employment/files/20261208_igaku_gijutsu-senmon.pdf/@@download/file": "W/\"0-2jmj7l5rSw0yVb/vlWAYkK/YBwk\"||0"
+      }
     },
     "kobe_u": {
-      "fingerprint": "25eedc8166ad2a57302d",
+      "fingerprint": "976cd88a03a0ad30eca9",
+      "inline_digest": "06e16449110f6b0d",
       "seen_urls": [
         "https://www.kobe-u.ac.jp/sites/default/files/img-announcement/2026-12/r8_shisetsu3.pdf",
         "https://www.kobe-u.ac.jp/sites/default/files/doc-announcement/2026-10/boshu02_nougaku_20261026.pdf",
@@ -116,7 +134,8 @@
       }
     },
     "kinki_nat": {
-      "fingerprint": "5d9b90d76952a130c0bc",
+      "fingerprint": "4713c3d4a614127fb3e1",
+      "inline_digest": "2265efc731158294",
       "seen_urls": [
         "https://kinki-ssj.adm.kyoto-u.ac.jp/",
         "https://kinki-ssj.adm.kyoto-u.ac.jp/gaiyo/",
@@ -128,7 +147,8 @@
       "pdf_sigs": {}
     },
     "kobe_city": {
-      "fingerprint": "3e2555f4a35b568469b1",
+      "fingerprint": "797e77c9bdca6be21949",
+      "inline_digest": "e2807b8b6aa1eda7",
       "seen_urls": [
         "https://www.city.kobe.lg.jp/documents/11869/shikenannai_keikensha.pdf",
         "https://www.city.kobe.lg.jp/documents/11869/shikenannai2.pdf",
@@ -162,7 +182,8 @@
       }
     },
     "osaka_city": {
-      "fingerprint": "905f2eba2a7b3c6cd779",
+      "fingerprint": "463925863be29ac9804e",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.city.osaka.lg.jp/gyouseiiinkai/page/0000346510.html",
         "https://www.city.osaka.lg.jp/gyouseiiinkai/page/0000647899.html",
@@ -173,7 +194,8 @@
       "pdf_sigs": {}
     },
     "osaka_pref": {
-      "fingerprint": "57f2770f2bd420719312",
+      "fingerprint": "f0caa442f295e634aaf8",
+      "inline_digest": "383bd215b49f5466",
       "seen_urls": [
         "https://www.pref.osaka.lg.jp/o040030/jinji/senkou/koumuin.html",
         "https://www.pref.osaka.lg.jp/o210010/jinji-i/guide/index.html",
@@ -186,7 +208,8 @@
       "pdf_sigs": {}
     },
     "osaka_pref_ex": {
-      "fingerprint": "692464adb53c3cf584fe",
+      "fingerprint": "3a4412204d8e6940304b",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.pref.osaka.lg.jp/o040030/jinji/senkou/r8_komuin.html",
         "https://www.pref.osaka.lg.jp/o040030/jinji/senkou/r7_komuin.html",
@@ -283,7 +306,8 @@
       "pdf_sigs": {}
     },
     "amagasaki": {
-      "fingerprint": "8640c9d5fcd6aae1d20c",
+      "fingerprint": "0a50cb0a8be363ddb3a5",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.city.amagasaki.hyogo.jp/shisei/bosyu/index.html",
         "https://www.city.amagasaki.hyogo.jp/shisei/bosyu/syokuin/index.html",
@@ -293,7 +317,8 @@
       "pdf_sigs": {}
     },
     "sakai_city": {
-      "fingerprint": "b08cbb59e145600f9bec",
+      "fingerprint": "c8f4d3b385d4f086b4a0",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/goukaku/r8-shu-ki-shakaijinjimu-saishu.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/index.html",
@@ -308,7 +333,8 @@
       "pdf_sigs": {}
     },
     "nishinomiya": {
-      "fingerprint": "de5518271771a5f352e0",
+      "fingerprint": "adaf3ae7c2a78aec843d",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.nishi.or.jp/shisei/saiyo/index.html",
         "https://www.nishi.or.jp/shisei/saiyo/saiyo_s/shichoubukyoku/index.html",
@@ -318,7 +344,8 @@
       "pdf_sigs": {}
     },
     "suita": {
-      "fingerprint": "9fca944befb236037f70",
+      "fingerprint": "1a23377118875e89fe9e",
+      "inline_digest": "34bd18d42b4e916d",
       "seen_urls": [
         "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/019/087/R8.return_youkou.pdf",
         "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/019/087/R8.9obojyokyo.pdf",
@@ -348,7 +375,8 @@
       }
     },
     "toyonaka": {
-      "fingerprint": "bbf9d5e7597911d23df3",
+      "fingerprint": "3d896becbb7eb5bbfad6",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.city.toyonaka.osaka.jp/joho/bosyu/saiyou/syokuinsaiyo/r4/R0812sikenkomurita.html",
         "https://www.city.toyonaka.osaka.jp/joho/bosyu/saiyou/index.html"
@@ -356,7 +384,8 @@
       "pdf_sigs": {}
     },
     "jinji_kinki": {
-      "fingerprint": "b6f9d62a88891d45770a",
+      "fingerprint": "0aa43ea01bf8fe2e985c",
+      "inline_digest": "2c971580cc996bc1",
       "seen_urls": [
         "https://www.jinji.go.jp/kinki/saiyo/kannai/saiyou.html",
         "https://www.jinji.go.jp/kinki.html",
@@ -366,12 +395,22 @@
       "pdf_sigs": {}
     },
     "courts_osaka": {
-      "fingerprint": "e3b0c44298fc1c149afb",
-      "seen_urls": [],
+      "fingerprint": "aff90511887f8d41514b",
+      "inline_digest": "74feec340629e662",
+      "seen_urls": [
+        "https://www.courts.go.jp/saiyo/sikenjoho/shikkokan/index.html",
+        "https://www.courts.go.jp/saiyo/sikenjoho/chuuto_saiyou/index.html",
+        "https://www.courts.go.jp/saiyo/sikenjoho/index.html",
+        "https://www.courts.go.jp/saiyo/sikenjoho/eizengikan_saiyou/index.html",
+        "https://www.courts.go.jp/saiyo/sikenjoho/siken/index.html",
+        "https://www-shiken.courts.go.jp",
+        "https://www.courts.go.jp/saiyo/sikenjoho/siken/osirase/index.html"
+      ],
       "pdf_sigs": {}
     },
     "ur": {
-      "fingerprint": "6c1f9fd0ae1c37f2f291",
+      "fingerprint": "07aca5f4c6beb77b4643",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.ur-net.go.jp/recruit/chuto/yoko.html",
         "https://www.ur-net.go.jp/jinji/keikensha/jobguide/clerical/",
@@ -380,12 +419,16 @@
       "pdf_sigs": {}
     },
     "otit": {
-      "fingerprint": "e3b0c44298fc1c149afb",
-      "seen_urls": [],
+      "fingerprint": "8057e4e0aab2c6860007",
+      "inline_digest": "ff00a26da22ba176",
+      "seen_urls": [
+        "https://www.otit.go.jp/saiyou/career.html"
+      ],
       "pdf_sigs": {}
     },
     "jica": {
-      "fingerprint": "358c69fb1ccdcf52f8f1",
+      "fingerprint": "f22698d970e6e4b0a04f",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.jica.go.jp/about/recruit/permanent/index.html",
         "https://www.jica.go.jp/about/recruit/index.html",
@@ -395,7 +438,8 @@
       "pdf_sigs": {}
     },
     "jasso": {
-      "fingerprint": "e59a7471960638a8b4d0",
+      "fingerprint": "e237bb364458e760e26d",
+      "inline_digest": "1fe9962a4a91808e",
       "seen_urls": [
         "https://www.jasso.go.jp/about/recruitment/bosyu.html",
         "https://www.jasso.go.jp/about/recruitment/johobusaiyo.html",
@@ -407,7 +451,8 @@
       "pdf_sigs": {}
     },
     "osaka_cci": {
-      "fingerprint": "e3b0c44298fc1c149afb",
+      "fingerprint": "d2a8af27704406f14e56",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [],
       "pdf_sigs": {}
     }
