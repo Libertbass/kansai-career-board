@@ -69,8 +69,12 @@ POSITIVE_KEYWORDS = (
 EXCLUDE_KEYWORDS = (
     "障害者",
     "障がい者",
+    "障害のある方",
     "事務c",
     "事務ｃ",
+    "技術系",
+    "技術職員",
+    "技官",
     "土木",
     "建築",
     "電気",
@@ -82,6 +86,7 @@ EXCLUDE_KEYWORDS = (
     "保健師",
     "保育士",
     "看護師",
+    "看護職",
     "助産師",
     "薬剤師",
     "歯科",
@@ -111,8 +116,11 @@ EXCLUDE_KEYWORDS = (
     "留学生・研究者宿舎",
     "新卒：",
     "新卒採用",
+    "新卒入職",
     "インターンシップ",
     "キャリアプラン",
+    "選考結果発表",
+    "合格者を発表",
 )
 
 NAV_NOISE = (
@@ -146,6 +154,8 @@ def classify_link(label: str, href: str) -> bool:
         return False
     low_href = href.lower().strip()
     if low_href.startswith(("javascript:", "mailto:", "tel:", "#")):
+        return False
+    if any(seg in low_href for seg in ("/voice/", "/interview/", "gijutsu", "/technical/")):
         return False
     if any(n == clean or clean.startswith(n + " ") for n in NAV_NOISE):
         return False

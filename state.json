@@ -1,5 +1,5 @@
 {
-  "updated_at_jst": "2026-12-11 19:40 JST",
+  "updated_at_jst": "2026-12-11 19:54 JST",
   "sources": {
     "ompu": {
       "fingerprint": "7eef9d47cbd5fa0dd01b",
@@ -12,52 +12,34 @@
       "pdf_sigs": {}
     },
     "kansai_u": {
-      "fingerprint": "5e359dc99d11b908c319",
+      "fingerprint": "8693fafc34d10da41597",
       "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.kansai-u.ac.jp/saiyo/annai/keiken/",
         "https://www.kansai-u.ac.jp/saiyo/annai/cf111edab6d88de1d499bd51fc84cdff483a6bb6.html",
-        "https://www.kansai-u.ac.jp/saiyo/2026/11/2027-3.html",
-        "https://www.kansai-u.ac.jp/saiyo/2026/11/2027-2.html",
-        "https://www.kansai-u.ac.jp/saiyo/2026/10/202604.html",
         "https://www.kansai-u.ac.jp/ja/",
         "https://www.kansai-u.ac.jp/saiyo/",
         "https://www.kansai-u.ac.jp/saiyo/jinzai/",
-        "https://www.kansai-u.ac.jp/saiyo/annai/keiyaku/",
-        "https://www.kansai-u.ac.jp/saiyo/2026/12/2027-4.html",
-        "https://www.kansai-u.ac.jp/saiyo/interview/05/",
-        "https://www.kansai-u.ac.jp/saiyo/interview/06/",
-        "https://www.kansai-u.ac.jp/saiyo/interview/07/",
-        "https://www.kansai-u.ac.jp/saiyo/interview/08/",
-        "https://www.kansai-u.ac.jp/saiyo/interview/09/",
-        "https://www.kansai-u.ac.jp/saiyo/interview/cc5f7c45de8aeee664ce02d0a26dd113f8c5a215.html",
-        "https://www.kansai-u.ac.jp/saiyo/interview/10/",
-        "https://www.kansai-u.ac.jp/saiyo/interview/11/",
-        "https://www.kansai-u.ac.jp/saiyo/interview/12/",
-        "https://www.kansai-u.ac.jp/saiyo/interview/13/"
+        "https://www.kansai-u.ac.jp/saiyo/annai/keiyaku/"
       ],
       "pdf_sigs": {}
     },
     "josho": {
-      "fingerprint": "db685f72ff5216d569e7",
+      "fingerprint": "8de3b8867136dba6a876",
       "inline_digest": "3c4168f8ffd3b809",
       "seen_urls": [
         "https://www.josho.ac.jp/recruit/recruit/entry.html",
-        "https://www.josho.ac.jp/recruit/index.html",
-        "https://www.josho.ac.jp/recruit/voice/voice02.html",
-        "https://www.josho.ac.jp/recruit/voice/voice08.html",
-        "https://www.josho.ac.jp/recruit/voice/voice09.html"
+        "https://www.josho.ac.jp/recruit/index.html"
       ],
       "pdf_sigs": {}
     },
     "kindai": {
-      "fingerprint": "9a1c7ea57870a5b99a2e",
+      "fingerprint": "fefb9e94bfa843bef1c4",
       "inline_digest": "ed9acb31c2254a2f",
       "seen_urls": [
         "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20250930-01.pdf",
         "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20250616-01.pdf",
         "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20260401-01.pdf",
-        "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20260916-01.pdf",
         "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20260916-02.pdf",
         "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20261210-01.pdf",
         "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20190417-01.pdf",
@@ -69,7 +51,7 @@
       ],
       "pdf_sigs": {
         "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20260401-01.pdf": "\"27e99-64e57fc489380\"|Tue, 31 Mar 2026 20:41:02 GMT|163481",
-        "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20260916-01.pdf": "\"2885b-65b8b47982900\"|Tue, 15 Sep 2026 20:20:20 GMT|165979"
+        "https://www.kindai.ac.jp/files/about-kindai/employment/staff/20260916-02.pdf": "\"29537-65d31fd8e3540\"|Tue, 06 Oct 2026 20:39:09 GMT|169271"
       }
     },
     "kwansei": {
@@ -106,16 +88,13 @@
       }
     },
     "osaka_u": {
-      "fingerprint": "194c225f3919570684bc",
+      "fingerprint": "b61578860f3b5db8fdb9",
       "inline_digest": "7687e2d5a3ceea76",
       "seen_urls": [
-        "https://www.osaka-u.ac.jp/ja/guide/employment/files/20261208_igaku_gijutsu-senmon.pdf/@@download/file",
         "https://www.osaka-u.ac.jp/ja/guide/employment/files/2t1sz/@@download/file",
         "https://www.osaka-u.ac.jp/ja/guide/employment"
       ],
-      "pdf_sigs": {
-        "https://www.osaka-u.ac.jp/ja/guide/employment/files/20261208_igaku_gijutsu-senmon.pdf/@@download/file": "W/\"0-2jmj7l5rSw0yVb/vlWAYkK/YBwk\"||0"
-      }
+      "pdf_sigs": {}
     },
     "kobe_u": {
       "fingerprint": "976cd88a03a0ad30eca9",
@@ -317,10 +296,9 @@
       "pdf_sigs": {}
     },
     "sakai_city": {
-      "fingerprint": "c8f4d3b385d4f086b4a0",
+      "fingerprint": "16897146d4c3993fc445",
       "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
-        "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/goukaku/r8-shu-ki-shakaijinjimu-saishu.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/index.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/index.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/index.html",
@@ -384,24 +362,22 @@
       "pdf_sigs": {}
     },
     "jinji_kinki": {
-      "fingerprint": "0aa43ea01bf8fe2e985c",
+      "fingerprint": "8c5655a85e8a403f4975",
       "inline_digest": "2c971580cc996bc1",
       "seen_urls": [
         "https://www.jinji.go.jp/kinki/saiyo/kannai/saiyou.html",
         "https://www.jinji.go.jp/kinki.html",
-        "https://www.jinji.go.jp/kinki/about/saiyo.html",
-        "https://www.jinji.go.jp/saiyo/siken/senkou_top.html"
+        "https://www.jinji.go.jp/kinki/about/saiyo.html"
       ],
       "pdf_sigs": {}
     },
     "courts_osaka": {
-      "fingerprint": "aff90511887f8d41514b",
+      "fingerprint": "4979f3609199b5c978d6",
       "inline_digest": "74feec340629e662",
       "seen_urls": [
         "https://www.courts.go.jp/saiyo/sikenjoho/shikkokan/index.html",
         "https://www.courts.go.jp/saiyo/sikenjoho/chuuto_saiyou/index.html",
         "https://www.courts.go.jp/saiyo/sikenjoho/index.html",
-        "https://www.courts.go.jp/saiyo/sikenjoho/eizengikan_saiyou/index.html",
         "https://www.courts.go.jp/saiyo/sikenjoho/siken/index.html",
         "https://www-shiken.courts.go.jp",
         "https://www.courts.go.jp/saiyo/sikenjoho/siken/osirase/index.html"
@@ -409,12 +385,11 @@
       "pdf_sigs": {}
     },
     "ur": {
-      "fingerprint": "07aca5f4c6beb77b4643",
+      "fingerprint": "787b57812b1b2a0cde16",
       "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.ur-net.go.jp/recruit/chuto/yoko.html",
-        "https://www.ur-net.go.jp/jinji/keikensha/jobguide/clerical/",
-        "https://www.ur-net.go.jp/jinji/keikensha/jobguide/technical/"
+        "https://www.ur-net.go.jp/jinji/keikensha/jobguide/clerical/"
       ],
       "pdf_sigs": {}
     },
