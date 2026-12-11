@@ -355,22 +355,22 @@
       "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=initDisp&screenId=GECA110010"
     },
     {
-      "name": "マイナビ転職（関西の学校法人・官公庁・団体 検索）",
+      "name": "マイナビ転職（関西の大学職員・学校法人 検索）",
       "desc": "応募から2〜3か月で入社できる私立大学の期中欠員募集・公的団体の正職員求人をチェック",
       "badge": "2〜3か月入社枠",
-      "url": "https://tenshoku.mynavi.jp/list/o16114+o16115/p27+p28/"
+      "url": "https://tenshoku.mynavi.jp/kansai/list/kw%E5%A4%A7%E5%AD%A6%E8%81%B7%E5%93%A1/"
     },
     {
-      "name": "doda（大阪・兵庫の学校法人／コンプライアンス内勤）",
-      "desc": "公立大学法人や大手企業の法務・反社チェック・コンプライアンス正社員（即入社枠）検索用",
+      "name": "doda 関西版（学校法人・コンプライアンス内勤）",
+      "desc": "大阪・兵庫で「学校法人」「コンプライアンス」「反社チェック」を検索（2〜3か月即入社枠）",
       "badge": "2〜3か月入社枠",
-      "url": "https://doda.jp/DodaFront/View/JobSearchList.action?pr=27%2C28&kw=%E5%AD%A6%E6%A0%A1%E6%B3%95%E4%BA%BA"
+      "url": "https://doda.jp/kansai/"
     },
     {
       "name": "厚労省「しょくばらぼ」（応募前の企業裏取り）",
       "desc": "民間や財団に応募する前、国に届出済みの実際の残業時間・有休取得率・平均勤続年数を10秒で確認",
       "badge": "ブラック排除",
-      "url": "https://shokubarabo.mhlw.go.jp/"
+      "url": "https://shokuba.mhlw.go.jp/"
     }
   ]
 }
