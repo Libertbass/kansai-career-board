@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "board_title_jp": "関西キャリア・公募レーダー",
+    "board_subtitle_jp": "大学職員・自治体社会人枠・準公的機関 厳選モニタリング（週2回自動更新）",
+    "schedule_jp": "毎週 火曜・金曜 18:00 自動巡回"
+  },
+  "priority_windows": [
+    {
+      "id": "kobe_d_202701",
+      "tier": "S",
+      "org": "神戸市（経験者通年枠・Dターム）",
+      "role": "総合事務（25〜39歳・経験年数不問）",
+      "open_date": "2027-01-01",
+      "close_date": "2027-01-15",
+      "commute_jp": "約40分（三宮）",
+      "salary_jp": "モデル年収 約450万〜530万円（月給約30.7万円〜＋賞与約4.6か月／公務員等の前歴換算あり）",
+      "exam_jp": "予備審査（SPI3＋エントリーシート）→ 1次Web面接(2/13-14) → 2次対面面接(3/6-7)",
+      "entry_timing_jp": "2027年10月1日 または 2028年4月1日 入庁",
+      "notes_jp": "専門試験なし・TOEIC足切りなし。同一年度内1回のみ受験可。1/1時点で公式枠を確認して出願する最優先枠。",
+      "url": "https://www.city.kobe.lg.jp/a14057/shise/shokuinsaiyou/kobe/ke/index.html",
+      "sim_url": "https://saiyou.city.kobe.lg.jp/"
+    },
+    {
+      "id": "amagasaki_2027_spring",
+      "tier": "S",
+      "org": "尼崎市（キャリア採用 2級ターゲット）",
+      "role": "事務職（既卒・正規職歴5年以上は上位『2級』スタート）",
+      "open_date": "2027-05-01",
+      "close_date": "2027-06-15",
+      "status_override_jp": "冬期枠は12/14朝締切のため見送り → 2027春夏定期枠を万全の書類で狙う",
+      "commute_jp": "約25〜35分",
+      "salary_jp": "2級モデル年収 約488万円（月給約29.3万円〜＋賞与約4.6か月）",
+      "exam_jp": "ES審査 → SPI3 ＋ オンライン面接 → 最終面接（専門試験なし）",
+      "entry_timing_jp": "2028年4月1日（または年度途中採用枠）",
+      "notes_jp": "正規職員歴5年以上で上位職（2級）要件対象。次回定期募集の開始を自動監視中。",
+      "url": "https://www.city.amagasaki.hyogo.jp/shisei/bosyu/index.html"
+    },
+    {
+      "id": "ompu_2027",
+      "tier": "S",
+      "org": "公立大学法人大阪（大阪公立大学）",
+      "role": "専任事務職員／常勤職員（キャリア・経験者）",
+      "open_date": "2027-04-01",
+      "close_date": "2027-09-30",
+      "status_override_jp": "随時・定期公募を自動監視中（新着が出次第トップに通知）",
+      "commute_jp": "約12〜17分（森ノ宮キャンパス直通）",
+      "salary_jp": "年収目安 480万〜620万円＋（前歴換算・賞与年4.5か月前後・年間休日125日超）",
+      "exam_jp": "書類選考 → 適性検査（SPI等）・小論文 → 面接",
+      "entry_timing_jp": "募集回による（10月または翌4月採用）",
+      "notes_jp": "アクセス・待遇・国際学生支援／コンプライアンス親和性すべて最高水準の本命法人。",
+      "url": "https://www.upc-osaka.ac.jp/recruit/"
+    },
+    {
+      "id": "kansai_u_2027",
+      "tier": "S",
+      "org": "学校法人関西大学",
+      "role": "専任事務職員（経験者採用）",
+      "open_date": "2027-08-15",
+      "close_date": "2027-09-25",
+      "status_override_jp": "例年8月下旬〜9月下旬受付（期中の独自公募も含め自動監視中）",
+      "commute_jp": "約40〜45分（千里山／梅田は15分）",
+      "salary_jp": "年収目安 520万〜680万円＋（関西私大トップクラス・年間休日約130日）",
+      "exam_jp": "書類＋短時間動画 → Web適性検査 → 面接（TOEICスコア足切りなし）",
+      "entry_timing_jp": "翌年4月1日採用",
+      "notes_jp": "年齢要件（30代前半対象内）クリア・英語スコア足切りなし・福利厚生極めて充実。",
+      "url": "https://www.kansai-u.ac.jp/saiyo/"
+    },
+    {
+      "id": "osaka_city_pref_2027",
+      "tier": "S",
+      "org": "大阪市・大阪府・堺市（社会人経験者枠）",
+      "role": "一般行政事務（26〜34歳枠／民間等経験者枠）",
+      "open_date": "2027-04-15",
+      "close_date": "2027-08-31",
+      "status_override_jp": "2027年春〜夏の本募集開始を自動監視中",
+      "commute_jp": "約11〜17分（谷町四丁目・淀屋橋）／堺東 約30分",
+      "salary_jp": "初年度満額モデル 約460万〜530万円（公務員・民間等の前歴換算あり）",
+      "exam_jp": "SPI3または基礎能力 ＋ 小論文・面接（日勤行政職・夜勤なし）",
+      "entry_timing_jp": "翌年4月1日（一部秋採用あり）",
+      "notes_jp": "通勤15分圏内・育休時短制度が最も安定した日勤行政ルート。",
+      "url": "https://www.city.osaka.lg.jp/shisei/category/3057-1-0-0-0-0-0-0-0-0.html"
+    },
+    {
+      "id": "ur_otit_2027",
+      "tier": "A",
+      "org": "UR都市機構（西日本・森ノ宮）／ 外国人技能実習機構（育成就労・大阪）",
+      "role": "経験者採用（事務系総合職／大阪事務所 地域限定）",
+      "open_date": "2027-04-01",
+      "close_date": "2027-10-31",
+      "status_override_jp": "次期クール公募を自動監視中（育成就労は2027年4月制度移行で増員注目）",
+      "commute_jp": "約12〜20分（森ノ宮・本町周辺）",
+      "salary_jp": "年収目安 430万〜560万円（賞与年2回・土日祝休）",
+      "exam_jp": "書類選考 → Web適性検査 → 面接",
+      "entry_timing_jp": "募集クールによる",
+      "notes_jp": "コンプライアンス・国際関連・在留審査事務の親和性が高い準公的機関。",
+      "url": "https://www.otit.go.jp/saiyou/"
+    }
+  ],
+  "sources": [
+    {
+      "id": "ompu",
+      "category": "大学職員",
+      "name": "公立大学法人大阪（大阪公立大学）",
+      "commute": "約12〜17分（森ノ宮等）",
+      "salary_band": "480〜620万円＋",
+      "url": "https://www.omu.moe/for/recruit-staff/",
+      "canary": "職員採用"
+    },
+    {
+      "id": "kansai_u",
+      "category": "大学職員",
+      "name": "学校法人関西大学",
+      "commute": "約40〜45分（梅田15分）",
+      "salary_band": "520〜680万円＋",
+      "url": "https://www.kansai-u.ac.jp/saiyo/",
+      "canary": "関西大学"
+    },
+    {
+      "id": "josho",
+      "category": "大学職員",
+      "name": "学校法人常翔学園（大阪工業大学等）",
+      "commute": "約20〜35分（梅田・大宮）",
+      "salary_band": "480〜620万円＋",
+      "url": "https://www.josho.ac.jp/recruit/",
+      "canary": "常翔学園"
+    },
+    {
+      "id": "kindai",
+      "category": "大学職員",
+      "name": "近畿大学（学校法人近畿大学）",
+      "commute": "約45分（東大阪）",
+      "salary_band": "500〜650万円＋",
+      "url": "https://www.kindai.ac.jp/about-kindai/employment/staff/",
+      "canary": "職員採用"
+    },
+    {
+      "id": "kwansei",
+      "category": "大学職員",
+      "name": "学校法人関西学院（関西学院大学）",
+      "commute": "約35〜45分（梅田・西宮）",
+      "salary_band": "520〜670万円＋",
+      "url": "https://ef.kwansei.ac.jp/recruitment/",
+      "canary": "関西学院"
+    },
+    {
+      "id": "konan",
+      "category": "大学職員",
+      "name": "学校法人甲南学園（甲南大学）",
+      "commute": "約35〜45分（摂津本山）",
+      "salary_band": "480〜620万円＋",
+      "url": "https://www.konan-u.ac.jp/saiyou/",
+      "canary": "甲南"
+    },
+    {
+      "id": "osaka_u",
+      "category": "大学職員",
+      "name": "国立大学法人大阪大学",
+      "commute": "約38〜58分（豊中・吹田）",
+      "salary_band": "430〜560万円＋",
+      "url": "https://www.osaka-u.ac.jp/ja/news/employ",
+      "canary": "採用"
+    },
+    {
+      "id": "kobe_u",
+      "category": "大学職員",
+      "name": "国立大学法人神戸大学",
+      "commute": "約45〜50分（六甲・三宮）",
+      "salary_band": "430〜550万円＋",
+      "url": "https://www.kobe-u.ac.jp/ja/about/action/employment/",
+      "canary": "神戸大学"
+    },
+    {
+      "id": "kinki_nat",
+      "category": "大学職員",
+      "name": "近畿地区国立大学法人等職員統一採用",
+      "commute": "大阪・兵庫圏内各法人",
+      "salary_band": "420〜550万円＋",
+      "url": "https://kinki-ssj.adm.kyoto-u.ac.jp/",
+      "canary": "国立大学法人"
+    },
+    {
+      "id": "kobe_city",
+      "category": "自治体・官公庁",
+      "name": "神戸市（経験者通年枠）",
+      "commute": "約40分（三宮）",
+      "salary_band": "450〜530万円",
+      "url": "https://www.city.kobe.lg.jp/a14057/shise/shokuinsaiyou/kobe/ke/index.html",
+      "canary": "神戸市"
+    },
+    {
+      "id": "osaka_city",
+      "category": "自治体・官公庁",
+      "name": "大阪市（職員採用・社会人枠）",
+      "commute": "約15分（淀屋橋）",
+      "salary_band": "460〜530万円",
+      "url": "https://www.city.osaka.lg.jp/shisei/category/3057-1-0-0-0-0-0-0-0-0.html",
+      "canary": "大阪市"
+    },
+    {
+      "id": "osaka_pref",
+      "category": "自治体・官公庁",
+      "name": "大阪府（人事委員会・社会人枠）",
+      "commute": "約11〜15分（谷町四丁目）",
+      "salary_band": "460〜530万円",
+      "url": "https://www.pref.osaka.lg.jp/o210010/jinji-i/saiyo/index.html",
+      "canary": "採用"
+    },
+    {
+      "id": "osaka_pref_ex",
+      "category": "自治体・官公庁",
+      "name": "大阪府（公務員経験者採用選考・専用枠）",
+      "commute": "約11〜15分（谷町四丁目）",
+      "salary_band": "470〜540万円",
+      "url": "https://www.pref.osaka.lg.jp/o040030/jinji/senkou/koumuin.html",
+      "canary": "公務員経験者採用"
+    },
+    {
+      "id": "amagasaki",
+      "category": "自治体・官公庁",
+      "name": "尼崎市（職員募集・キャリア採用）",
+      "commute": "約25〜35分",
+      "salary_band": "約488万円（2級モデル）",
+      "url": "https://www.city.amagasaki.hyogo.jp/shisei/bosyu/index.html",
+      "canary": "職員"
+    },
+    {
+      "id": "sakai_city",
+      "category": "自治体・官公庁",
+      "name": "堺市（職員採用試験情報）",
+      "commute": "約30〜35分",
+      "salary_band": "460〜530万円",
+      "url": "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/index.html",
+      "canary": "堺市"
+    },
+    {
+      "id": "nishinomiya",
+      "category": "自治体・官公庁",
+      "name": "西宮市（現在募集中の正規職員）",
+      "commute": "約30〜35分",
+      "salary_band": "450〜520万円",
+      "url": "https://www.nishi.or.jp/shisei/saiyo/saiyo_s/shichoubukyoku/bosyuuchuu/index.html",
+      "canary": "西宮市"
+    },
+    {
+      "id": "suita",
+      "category": "自治体・官公庁",
+      "name": "吹田市（職員採用試験）",
+      "commute": "約35〜40分",
+      "salary_band": "450〜520万円",
+      "url": "https://www.city.suita.osaka.jp/shisei/1019085/1019087/index.html",
+      "canary": "吹田市"
+    },
+    {
+      "id": "toyonaka",
+      "category": "自治体・官公庁",
+      "name": "豊中市（職員採用情報）",
+      "commute": "約35〜40分",
+      "salary_band": "450〜520万円",
+      "url": "https://www.city.toyonaka.osaka.jp/joho/bosyu/index.html",
+      "canary": "採用"
+    },
+    {
+      "id": "jinji_kinki",
+      "category": "自治体・官公庁",
+      "name": "人事院近畿事務局（国家公務員・経験者選考）",
+      "commute": "約15〜20分（大阪合同庁舎）",
+      "salary_band": "450〜550万円",
+      "url": "https://www.jinji.go.jp/kinki.html",
+      "canary": "人事院"
+    },
+    {
+      "id": "courts_osaka",
+      "category": "自治体・官公庁",
+      "name": "裁判所（大阪高裁・地裁 選考採用情報）",
+      "commute": "約18〜22分（淀屋橋・北浜）",
+      "salary_band": "440〜530万円",
+      "url": "https://www.courts.go.jp/osaka/about_tiho/saiyo/index.html",
+      "canary": "採用"
+    },
+    {
+      "id": "ur",
+      "category": "準公的・国際",
+      "name": "UR都市機構（経験者・キャリア採用）",
+      "commute": "約12〜15分（西日本支社・森ノ宮）",
+      "salary_band": "450〜600万円＋",
+      "url": "https://www.ur-net.go.jp/jinji/keikensha/",
+      "canary": "採用"
+    },
+    {
+      "id": "otit",
+      "category": "準公的・国際",
+      "name": "外国人技能実習機構（育成就労・大阪事務所）",
+      "commute": "約15〜20分（転居転勤なし）",
+      "salary_band": "420〜530万円",
+      "url": "https://www.otit.go.jp/saiyou/",
+      "canary": "外国人技能実習機構"
+    },
+    {
+      "id": "jica",
+      "category": "準公的・国際",
+      "name": "JICA（国際協力機構・社会人／ジョブ型）",
+      "commute": "約45分（JICA関西・神戸）",
+      "salary_band": "450〜600万円",
+      "url": "https://www.jica.go.jp/about/recruit/index.html",
+      "canary": "採用"
+    },
+    {
+      "id": "jasso",
+      "category": "準公的・国際",
+      "name": "JASSO（日本学生支援機構 職員採用）",
+      "commute": "大阪支部ほか",
+      "salary_band": "420〜540万円",
+      "url": "https://www.jasso.go.jp/about/recruitment/index.html",
+      "canary": "採用"
+    },
+    {
+      "id": "osaka_cci",
+      "category": "準公的・国際",
+      "name": "大阪商工会議所（職員採用）",
+      "commute": "約15〜18分（堺筋本町）",
+      "salary_band": "450〜600万円＋",
+      "url": "https://www.osaka.cci.or.jp/Saiyou/",
+      "canary": "大阪商工会議所"
+    }
+  ],
+  "quick_portals": [
+    {
+      "name": "PUBLIC CONNECT（大阪・兵庫 自治体キャリア公募）",
+      "desc": "尼崎市など関西の自治体中途・キャリア枠が集まる公式プラットフォーム",
+      "badge": "自治体直結",
+      "url": "https://public-connect.jp/"
+    },
+    {
+      "name": "武庫川学院（武庫川女子大学 職員採用公式）",
+      "desc": "阪神直通で約25〜30分・転居転勤なしの優良学校法人（※公式ページ直接確認用）",
+      "badge": "大学独自公募",
+      "url": "https://www.mukogawa-u.ac.jp/adoption/"
+    },
+    {
+      "name": "JETRO（日本貿易振興機構 経験者採用）",
+      "desc": "大阪本部あり・国際業務×公的機関の経験者採用ページ",
+      "badge": "準公的・国際",
+      "url": "https://www.jetro.go.jp/hrportal/career.html"
+    },
+    {
+      "name": "JREC-IN Portal（大学・研究機関 事務／国際支援枠）",
+      "desc": "国立・私立大学の国際課・研究支援・常勤事務の独自公募を検索",
+      "badge": "競争率低め",
+      "url": "https://jrecin.jst.go.jp/seek/SeekTop"
+    },
+    {
+      "name": "ハローワーク公式（学校法人・公益法人・独法チェック）",
+      "desc": "フリーワードに「学校法人」や「公益財団法人」＋大阪府・正社員を入れて隠れ優良公募を検索",
+      "badge": "穴場ルート",
+      "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=initDisp&screenId=GECA110010"
+    },
+    {
+      "name": "厚労省「しょくばらぼ」（応募前の企業裏取り）",
+      "desc": "民間や財団に応募する前、国に届出済みの実際の残業時間・有休取得率・平均勤続年数を10秒で確認",
+      "badge": "ブラック排除",
+      "url": "https://shokubarabo.mhlw.go.jp/"
+    }
+  ]
+}
