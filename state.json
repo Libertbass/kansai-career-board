@@ -1,5 +1,5 @@
 {
-  "updated_at_jst": "2026-12-11 19:54 JST",
+  "updated_at_jst": "2026-12-16 13:09 JST",
   "sources": {
     "ompu": {
       "fingerprint": "7eef9d47cbd5fa0dd01b",
@@ -97,19 +97,21 @@
       "pdf_sigs": {}
     },
     "kobe_u": {
-      "fingerprint": "976cd88a03a0ad30eca9",
+      "fingerprint": "c03a5a7b212b94f24296",
       "inline_digest": "06e16449110f6b0d",
       "seen_urls": [
         "https://www.kobe-u.ac.jp/sites/default/files/img-announcement/2026-12/r8_shisetsu3.pdf",
         "https://www.kobe-u.ac.jp/sites/default/files/doc-announcement/2026-10/boshu02_nougaku_20261026.pdf",
         "https://www.kobe-u.ac.jp/sites/default/files/img-announcement/2026-10/20261008.pdf",
+        "https://www.kobe-u.ac.jp/sites/default/files/img-announcement/2026-12/20261215_ksui.pdf",
         "https://www.kobe-u.ac.jp/ja/about/public-information/employment-rate/",
         "https://www.kobe-u.ac.jp/docs/ja/employment/part-time/"
       ],
       "pdf_sigs": {
         "https://www.kobe-u.ac.jp/sites/default/files/img-announcement/2026-12/r8_shisetsu3.pdf": "\"2f291-661ca999c1c74\"|Fri, 04 Dec 2026 08:24:08 GMT|193169",
         "https://www.kobe-u.ac.jp/sites/default/files/doc-announcement/2026-10/boshu02_nougaku_20261026.pdf": "\"46f02-65eb56218c436\"|Mon, 26 Oct 2026 02:49:48 GMT|290562",
-        "https://www.kobe-u.ac.jp/sites/default/files/img-announcement/2026-10/20261008.pdf": "\"29dc4-65d4d6f83451a\"|Thu, 08 Oct 2026 05:23:45 GMT|171460"
+        "https://www.kobe-u.ac.jp/sites/default/files/img-announcement/2026-10/20261008.pdf": "\"29dc4-65d4d6f83451a\"|Thu, 08 Oct 2026 05:23:45 GMT|171460",
+        "https://www.kobe-u.ac.jp/sites/default/files/img-announcement/2026-12/20261215_ksui.pdf": "\"28f55-662a69509fe3c\"|Tue, 15 Dec 2026 06:51:04 GMT|167765"
       }
     },
     "kinki_nat": {
@@ -161,12 +163,12 @@
       }
     },
     "osaka_city": {
-      "fingerprint": "463925863be29ac9804e",
-      "inline_digest": "e3b0c44298fc1c14",
+      "fingerprint": "2a49568e8eec9b09f4ef",
+      "inline_digest": "a294c68ee2b8b856",
       "seen_urls": [
         "https://www.city.osaka.lg.jp/gyouseiiinkai/page/0000346510.html",
         "https://www.city.osaka.lg.jp/gyouseiiinkai/page/0000647899.html",
-        "https://www.city.osaka.lg.jp/gyouseiiinkai/page/0000002928.html",
+        "https://www.city.osaka.lg.jp/sumiyoshi/page/0000694059.html",
         "https://www.city.osaka.lg.jp/shisei/category/3057-1-0-0-0-0-0-0-0-0.html",
         "https://www.city.osaka.lg.jp/contents/wdu250/shokuinsaiyou/index.html"
       ],
@@ -296,7 +298,7 @@
       "pdf_sigs": {}
     },
     "sakai_city": {
-      "fingerprint": "16897146d4c3993fc445",
+      "fingerprint": "07b16d63e846f5bce392",
       "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.city.sakai.lg.jp/shisei/jinji/index.html",
@@ -306,23 +308,23 @@
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/r8saiyoshikenyotei.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/henkouten.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/kakonoshikenjoho/index.html",
-        "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/reidai.html"
+        "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/reidai.html",
+        "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/kakonoshikenjoho/saiyosikennjissijokyo_R7.html"
       ],
       "pdf_sigs": {}
     },
     "nishinomiya": {
-      "fingerprint": "adaf3ae7c2a78aec843d",
+      "fingerprint": "3f363f6ad867a1a29d03",
       "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.nishi.or.jp/shisei/saiyo/index.html",
         "https://www.nishi.or.jp/shisei/saiyo/saiyo_s/shichoubukyoku/index.html",
-        "https://www.nishi.or.jp/shisei/saiyo/saiyo_s/shichoubukyoku/bosyuuchuu/r09_shisyo_saiyo.html",
-        "https://www.nishi.or.jp/shisei/saiyo/saiyo_s/shichoubukyoku/bosyuuchuu/r09_jimu_obojokyo.html"
+        "https://www.nishi.or.jp/shisei/saiyo/saiyo_s/shichoubukyoku/bosyuuchuu/r09_shisyo_saiyo.html"
       ],
       "pdf_sigs": {}
     },
     "suita": {
-      "fingerprint": "1a23377118875e89fe9e",
+      "fingerprint": "0f7f2db0f743bd196d79",
       "inline_digest": "34bd18d42b4e916d",
       "seen_urls": [
         "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/019/087/R8.return_youkou.pdf",
@@ -332,7 +334,6 @@
         "https://www.city.suita.osaka.jp/shisei/1019085/1019087/1019215/index.html",
         "https://www.city.suita.osaka.jp/_res/projects/default_project/_page_/001/019/087/panhuretto.pdf",
         "https://www.city.suita.osaka.jp/shisei/1019085/index.html",
-        "https://www.city.suita.osaka.jp/shisei/1019085/1019087/1019215/1045819.html",
         "https://www.instagram.com/saiyo_suita/",
         "https://www.instagram.com/reel/DYEdCqNpBOD/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
         "https://secure.bsmrt.biz/suita/u/job.php?job_pages_code=4",
