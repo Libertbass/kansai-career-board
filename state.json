@@ -1,13 +1,13 @@
 {
-  "updated_at_jst": "2026-12-16 13:09 JST",
+  "updated_at_jst": "2026-12-19 00:37 JST",
   "sources": {
     "ompu": {
-      "fingerprint": "7eef9d47cbd5fa0dd01b",
-      "inline_digest": "47841b3d98da7cd5",
+      "fingerprint": "10b96da4d0ca3676ef85",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
-        "https://www.omu.moe/news/2026-11-30-55e5379d.html",
-        "https://www.omu.moe/news/2026-12-03-2a0f5db2.html",
-        "https://www.omu.moe/news/2026-10-09-c2205a28.html"
+        "https://www.omu.moe/news/2026-10-09-c2205a28.html",
+        "https://www.omu.moe/news/2026-12-16-d5e915f3.html",
+        "https://www.omu.moe/news/2026-12-03-2a0f5db2.html"
       ],
       "pdf_sigs": {}
     },
@@ -298,18 +298,18 @@
       "pdf_sigs": {}
     },
     "sakai_city": {
-      "fingerprint": "07b16d63e846f5bce392",
+      "fingerprint": "3bf29eb90529907c92c7",
       "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.city.sakai.lg.jp/shisei/jinji/index.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/index.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/index.html",
+        "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/moushikomihouhou.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/jukenannai.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/r8saiyoshikenyotei.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/henkouten.html",
         "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/kakonoshikenjoho/index.html",
-        "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/reidai.html",
-        "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/kakonoshikenjoho/saiyosikennjissijokyo_R7.html"
+        "https://www.city.sakai.lg.jp/shisei/jinji/shokuinsaiyo/saiyoannai/saiyoshikenjoho/reidai.html"
       ],
       "pdf_sigs": {}
     },
@@ -373,8 +373,8 @@
       "pdf_sigs": {}
     },
     "courts_osaka": {
-      "fingerprint": "4979f3609199b5c978d6",
-      "inline_digest": "74feec340629e662",
+      "fingerprint": "46776930887ef640c4c6",
+      "inline_digest": "c6c8cf0bbe6c6c1d",
       "seen_urls": [
         "https://www.courts.go.jp/saiyo/sikenjoho/shikkokan/index.html",
         "https://www.courts.go.jp/saiyo/sikenjoho/chuuto_saiyou/index.html",
