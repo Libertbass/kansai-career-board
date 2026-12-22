@@ -1,13 +1,12 @@
 {
-  "updated_at_jst": "2026-12-19 00:37 JST",
+  "updated_at_jst": "2026-12-23 01:30 JST",
   "sources": {
     "ompu": {
-      "fingerprint": "10b96da4d0ca3676ef85",
+      "fingerprint": "2ff0dd91361d0d75d294",
       "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.omu.moe/news/2026-10-09-c2205a28.html",
-        "https://www.omu.moe/news/2026-12-16-d5e915f3.html",
-        "https://www.omu.moe/news/2026-12-03-2a0f5db2.html"
+        "https://www.omu.moe/news/2026-12-16-d5e915f3.html"
       ],
       "pdf_sigs": {}
     },
@@ -163,12 +162,11 @@
       }
     },
     "osaka_city": {
-      "fingerprint": "2a49568e8eec9b09f4ef",
-      "inline_digest": "a294c68ee2b8b856",
+      "fingerprint": "c6ea7792e2556a4298e2",
+      "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.city.osaka.lg.jp/gyouseiiinkai/page/0000346510.html",
         "https://www.city.osaka.lg.jp/gyouseiiinkai/page/0000647899.html",
-        "https://www.city.osaka.lg.jp/sumiyoshi/page/0000694059.html",
         "https://www.city.osaka.lg.jp/shisei/category/3057-1-0-0-0-0-0-0-0-0.html",
         "https://www.city.osaka.lg.jp/contents/wdu250/shokuinsaiyou/index.html"
       ],
@@ -314,12 +312,11 @@
       "pdf_sigs": {}
     },
     "nishinomiya": {
-      "fingerprint": "3f363f6ad867a1a29d03",
+      "fingerprint": "4729674e25f921335fa9",
       "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.nishi.or.jp/shisei/saiyo/index.html",
-        "https://www.nishi.or.jp/shisei/saiyo/saiyo_s/shichoubukyoku/index.html",
-        "https://www.nishi.or.jp/shisei/saiyo/saiyo_s/shichoubukyoku/bosyuuchuu/r09_shisyo_saiyo.html"
+        "https://www.nishi.or.jp/shisei/saiyo/saiyo_s/shichoubukyoku/index.html"
       ],
       "pdf_sigs": {}
     },
