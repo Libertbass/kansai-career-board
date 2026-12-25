@@ -1,11 +1,12 @@
 {
-  "updated_at_jst": "2026-12-23 01:30 JST",
+  "updated_at_jst": "2026-12-26 01:17 JST",
   "sources": {
     "ompu": {
-      "fingerprint": "2ff0dd91361d0d75d294",
+      "fingerprint": "24a46bef99161c029c11",
       "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
         "https://www.omu.moe/news/2026-10-09-c2205a28.html",
+        "https://www.omu.moe/news/2026-12-23-2e8d39a4.html",
         "https://www.omu.moe/news/2026-12-16-d5e915f3.html"
       ],
       "pdf_sigs": {}
@@ -54,8 +55,8 @@
       }
     },
     "kwansei": {
-      "fingerprint": "29863a40ab4bfeb2432e",
-      "inline_digest": "c5456dd7c361a4b4",
+      "fingerprint": "4cb6ca31887d3489d79d",
+      "inline_digest": "36fb74991d6fe0e0",
       "seen_urls": [
         "https://ef.kwansei.ac.jp/assets/7401b52d9972e1e9d4549a64cdb39942.pdf",
         "https://ef.kwansei.ac.jp/assets/b70fa1cc3d462e4c7089c44c2b2c3072.pdf",
@@ -351,9 +352,10 @@
       }
     },
     "toyonaka": {
-      "fingerprint": "3d896becbb7eb5bbfad6",
+      "fingerprint": "5c82696e0f06dc262605",
       "inline_digest": "e3b0c44298fc1c14",
       "seen_urls": [
+        "https://www.city.toyonaka.osaka.jp/joho/bosyu/saiyou/syokuinsaiyo/ninkiduki_info/r08ninntann_goukaku.html",
         "https://www.city.toyonaka.osaka.jp/joho/bosyu/saiyou/syokuinsaiyo/r4/R0812sikenkomurita.html",
         "https://www.city.toyonaka.osaka.jp/joho/bosyu/saiyou/index.html"
       ],
@@ -411,12 +413,11 @@
       "pdf_sigs": {}
     },
     "jasso": {
-      "fingerprint": "e237bb364458e760e26d",
-      "inline_digest": "1fe9962a4a91808e",
+      "fingerprint": "657c42cd71234efb55f4",
+      "inline_digest": "7327e2d33939107a",
       "seen_urls": [
         "https://www.jasso.go.jp/about/recruitment/bosyu.html",
-        "https://www.jasso.go.jp/about/recruitment/johobusaiyo.html",
-        "https://www.jasso.go.jp/about/recruitment/1218028_3279.html",
+        "https://www.jasso.go.jp/about/recruitment/johobusaiyo/index.html",
         "https://www.jasso.go.jp/about/recruitment/tsunenbosyu.html",
         "https://www.jasso.go.jp/about/recruitment/1218479_3279.html",
         "https://www.jasso.go.jp/about/recruitment/hijoukin/index.html"
